@@ -24,7 +24,7 @@ CLEAN_SUBPROJECTS=${CLEAN_SUBPROJECTS_${SUBPROJECTS}}
 
 
 # Project Name
-PROJECTNAME=XC8-18F25K83_PEC11R_RotaryEncoder.X
+PROJECTNAME=xc8-pic18f25k83_pec11r-rotary-encoder.X
 
 # Active Configuration
 DEFAULTCONF=default
