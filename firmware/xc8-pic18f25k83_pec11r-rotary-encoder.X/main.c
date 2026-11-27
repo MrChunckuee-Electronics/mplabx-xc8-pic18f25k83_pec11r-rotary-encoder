@@ -12,7 +12,7 @@
  * Description:     Rotary Encoder demo test with 16x2 LCD display.
  *******************************************************************************
  * Rev.         Date            Comment
- *  v1.0.0      30/09/2026      - Creación y prueba de funcionamiento
+ *  v1.0.0      30/09/2026      - Creacion y prueba de funcionamiento
  ******************************************************************************/
 
 #include "DEVICEConfig.h" //Config fuses
